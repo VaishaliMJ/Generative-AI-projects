@@ -2,7 +2,7 @@
         Problem Statement   :   Streamlit application with Search Engine and Tools 
         File Name           :   app.py
         Name                :   Vaishali M. Jorwekar
-        Date                :   5 Nov 2025
+        Date                :   5 Nov 2026
 ------------------------------------------------------------------------------"""
 ###############################################################################
 #   Import Libraries
@@ -41,7 +41,7 @@ from dotenv import load_dotenv
 #   Output Params   :   None
 #   Description     :   Creates tools for the Streamlit application
 #   Author          :   Vaishali M Jorwekar
-#   Date            :   5 Nov 2025
+#   Date            :   5 Nov 2026
 ###############################################################################
 
 def toolsCreation():
@@ -75,7 +75,7 @@ def toolsCreation():
 #   Output Params   :   None
 #   Description     :   Load the LLM model using Ollama
 #   Author          :   Vaishali M Jorwekar
-#   Date            :   5 Nov 2025
+#   Date            :   5 Nov 2026
 ###############################################################################
 def getLLMModel(groq_API_key):
     llm=ChatGroq(model="openai/gpt-oss-120b",groq_api_key=groq_API_key)
@@ -87,7 +87,7 @@ def getLLMModel(groq_API_key):
 #   Output Params   :   None
 #   Description     :   Set the Streamlit page configuration
 #   Author          :   Vaishali M Jorwekar
-#   Date            :   5 Nov 2025
+#   Date            :   5 Nov 2026
 ###############################################################################
 def setStreamlitPageConfig(tools,groq_API_key):
     #response=""
@@ -146,7 +146,7 @@ def setStreamlitPageConfig(tools,groq_API_key):
 #   Output Params   :   None
 #   Description     :   Entry point of the program
 #   Author          :   Vaishali M Jorwekar
-#   Date            :   5 Nov 2025
+#   Date            :   5 Nov 2026
 ###############################################################################
 def main():
     #   load environment variables from .env file
